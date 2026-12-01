@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 9,
-  "versionName": "0.3.2-alpha.1",
-  "apk": "VPNHome-9.apk",
-  "sha256": "0bb446f63bbf46f956b9d8d620cd01a90cfbfc0602e3aa9bc8074c7b5e5ce6ec",
+  "versionCode": 10,
+  "versionName": "0.3.3-alpha.1",
+  "apk": "VPNHome-10.apk",
+  "sha256": "f2442343e1084a561ffc1d20062e430abbd5a34bc9f1410eccb6358ec6112004",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Новый главный экран, вкладки Сети и Настройки, отдельные режимы обычного VPN и VPN + объединение, диагностика запуска Xray."
+  "notes": "Исправлен контраст текста, новая кнопка подключения, компактные режимы, карточки подписок, полноэкранный выбор сервера и обновлённая навигация. Сетевое ядро сохранено."
 }
