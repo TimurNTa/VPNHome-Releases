@@ -1,0 +1,9 @@
+{
+  "package": "app.vpnhome.android",
+  "versionCode": 7,
+  "versionName": "0.3.0-alpha.3",
+  "apk": "VPNHome-7.apk",
+  "sha256": "b8fd243d594e8f10a5cf7d0df3415c2da58ffb495ff70a0c5c22ba9ce303d551",
+  "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
+  "notes": "Официальный парсер libXray, локальный SOCKS5-мост, обновления внутри приложения."
+}
