@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 15,
-  "versionName": "0.4.0-alpha.4",
-  "apk": "VPNHome-15.apk",
-  "sha256": "279130e2e9f967c45917fa7ff91fb082d73ed599273f6164162fdc83fa559cea",
+  "versionCode": 16,
+  "versionName": "0.4.0-alpha.5",
+  "apk": "VPNHome-16.apk",
+  "sha256": "95c37e4a930c55ee628f0efd717bf95c52efa3c481b969b0d77a6e6b2b0f3dba",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Стабилизация раздачи: запрос остановки при выключении VPN, сохранение токена только в памяти, проверка состояния Shizzi и ожидание ответа. VPN-ядро без изменений."
+  "notes": "Упрощён раздел раздачи интернета: мини-инструкция и ссылки на Shizuku и Shizzi. Удалено управление раздачей через токены. Сетевое ядро без изменений."
 }
