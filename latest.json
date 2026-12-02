@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 20,
-  "versionName": "0.4.3-alpha.1",
-  "apk": "VPNHome-20.apk",
-  "sha256": "a39102a6245ecdf84ce8b635ce6df9d7aa991815aaebe74c501c491fd05c6e74",
+  "versionCode": 21,
+  "versionName": "0.4.4-alpha.1",
+  "apk": "VPNHome-21.apk",
+  "sha256": "21de114bca7224223fe67bbb6d2d2782cf3f6971e51a9052e653f1008df3fea3",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Маршрутизация сайтов через Xray: встроенный набор российских сервисов, поддерживаемые правила доменов и IP из подписок, сохранение правил при смене сервера и отдельная HTTPS-проверка через VPN."
+  "notes": "Компактные карточки подписок, кнопки поддержки и кабинета, QR-импорт, выбор проверенного сервера, ограниченный импорт Amnezia Xray, две новые темы и снижение лишней анимации."
 }
