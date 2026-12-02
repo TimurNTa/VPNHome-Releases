@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 22,
-  "versionName": "0.4.4-alpha.2",
-  "apk": "VPNHome-22.apk",
-  "sha256": "9187e620c9f99403194736a409f0a63454b3533890c32e019fa9f044c55e40a7",
+  "versionCode": 23,
+  "versionName": "0.4.4-alpha.3",
+  "apk": "VPNHome-23.apk",
+  "sha256": "014283d5214b21e5c68919fcef6e88deb7b69372e14f7005d0c8c36ed577afa4",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Улучшен импорт Amnezia: распознавание ключей подписки и AmneziaWG, поддержка вложенной конфигурации Xray, точные сообщения об ошибках. Подключение Premium и AWG пока не реализовано."
+  "notes": "Исправлено декодирование ключей Amnezia с несовпадающей длиной qCompress. Ключи Premium API v2 и AmneziaWG распознаются корректнее. Подключение Premium/AWG ещё не реализовано."
 }
