@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 17,
-  "versionName": "0.4.1-alpha.1",
-  "apk": "VPNHome-17.apk",
-  "sha256": "fd1a9d9b075ec32cb182fd4bcd04ba57ac36c2c251ff75fabb96971e17b31ce2",
+  "versionCode": 18,
+  "versionName": "0.4.1-alpha.2",
+  "apk": "VPNHome-18.apk",
+  "sha256": "575728c8d46d2c79b4db1804037f812c5a356151fb4f6d1659c5bde4a3676cff",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Новый интерфейс в стиле мягкого стекла, плавающая навигация, экран подписок, иконки приложений и параллельная проверка задержки без блокировки выбора сервера."
+  "notes": "Выбор DNS для Android-туннеля, локальный журнал подключения и смены серверов с поиском и копированием. По умолчанию сохранены прежние DNS; ядро Xray и балансировщик без изменений."
 }
