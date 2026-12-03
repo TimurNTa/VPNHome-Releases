@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 29,
-  "versionName": "0.4.4-alpha.9",
-  "apk": "VPNHome-29.apk",
-  "sha256": "f6871b437f7c776166e8ec7dfd05eca0bd93e56214d9e5a094a9aad4a2f6a832",
+  "versionCode": 30,
+  "versionName": "0.4.4-alpha.10",
+  "apk": "VPNHome-30.apk",
+  "sha256": "1f7e68a1b366abfe871261f4576a62963b575f65968abf60de876b8915ee3824",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Плавное раскрытие подписок, отдельная прокрутка серверов, подсветка выбора и меню под плюсом. Нижние кнопки импорта сдвигаются списком, цвета VPNHome сохранены."
+  "notes": "Исправлено открытие настроек с главного экрана. Подписки и оформление сохранены."
 }
