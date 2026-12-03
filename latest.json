@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 30,
-  "versionName": "0.4.4-alpha.10",
-  "apk": "VPNHome-30.apk",
-  "sha256": "1f7e68a1b366abfe871261f4576a62963b575f65968abf60de876b8915ee3824",
+  "versionCode": 31,
+  "versionName": "0.4.4-alpha.11",
+  "apk": "VPNHome-31.apk",
+  "sha256": "2d347b727ecccbe95ca17147835b1739fb6fec75ca13dd79caa8b108d83824d1",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Исправлено открытие настроек с главного экрана. Подписки и оформление сохранены."
+  "notes": "Компактная главная, обновление подписок при включённом VPN, приоритет выбранных серверов при проверке и улучшенный импорт AmneziaWG .conf."
 }
