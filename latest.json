@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 35,
-  "versionName": "0.4.4-alpha.15",
-  "apk": "VPNHome-35.apk",
-  "sha256": "6008496bc4d6336ca856336a047c198bec8229280ff15aa2b7a80be87dcb21dc",
+  "versionCode": 36,
+  "versionName": "0.4.4-alpha.16",
+  "apk": "VPNHome-36.apk",
+  "sha256": "0562d667ec3cf5dc8d80a61cd9b8850cf55bd9bed007daa7d392f19ac56d0e97",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Экспериментальная совместимость подписок с Happ, распознавание заглушек провайдера. Сохранены изменения alpha.14."
+  "notes": "Импорт Xray JSON и защищённые группы серверов, опциональный собственный HWID в режиме Happ. Экспериментальная совместимость LEDOKOL."
 }
