@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 36,
-  "versionName": "0.4.4-alpha.16",
-  "apk": "VPNHome-36.apk",
-  "sha256": "0562d667ec3cf5dc8d80a61cd9b8850cf55bd9bed007daa7d392f19ac56d0e97",
+  "versionCode": 37,
+  "versionName": "0.4.4-alpha.17",
+  "apk": "VPNHome-37.apk",
+  "sha256": "3415fbd67c1e23ed32c20f1fe2ee1dd338523b67d28c08bbbb8d6c5d8d2dbd04",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Импорт Xray JSON и защищённые группы серверов, опциональный собственный HWID в режиме Happ. Экспериментальная совместимость LEDOKOL."
+  "notes": "Remnawave: импорт совместимых прокси из Sing-box и Clash/Mihomo/Stash YAML, диагностика HWID и лимитов, отдельный режим клиента."
 }
