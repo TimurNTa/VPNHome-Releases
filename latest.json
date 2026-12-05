@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 34,
-  "versionName": "0.4.4-alpha.14",
-  "apk": "VPNHome-34.apk",
-  "sha256": "158daa3043f4600103c90867c31225e549bd8a9855a213e12c3566e248d4fc29",
+  "versionCode": 35,
+  "versionName": "0.4.4-alpha.15",
+  "apk": "VPNHome-35.apk",
+  "sha256": "6008496bc4d6336ca856336a047c198bec8229280ff15aa2b7a80be87dcb21dc",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Фоновая загрузка APK с уведомлением, сохранение выбора сервера, автопинг TCP при входе и по интервалу 1/6/12 часов. Исправление публикации при исчерпании квоты артефактов."
+  "notes": "Экспериментальная совместимость подписок с Happ, распознавание заглушек провайдера. Сохранены изменения alpha.14."
 }
