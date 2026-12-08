@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 39,
-  "versionName": "0.4.4-alpha.19",
-  "apk": "VPNHome-39.apk",
-  "sha256": "84e7a7273cf98869233247033ff9d5704baa9b99c40031563674fdc0ade09530",
+  "versionCode": 40,
+  "versionName": "0.4.4-alpha.20",
+  "apk": "VPNHome-40.apk",
+  "sha256": "59a5702efd0a276cfd2cb7cbd9ac71d33585864b83a7d7472ff29bedb89a24c2",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Новый бесплатный режим Anti-DPI: локальная TLS-фрагментация без root и VPN-сервера. IP не меняется; обход зависит от сети. Обычный VPN не переключается автоматически."
+  "notes": "Откат Anti-DPI. Восстановлена функциональность Alpha 18; прежние VPN-профили и настройки сохраняются."
 }
