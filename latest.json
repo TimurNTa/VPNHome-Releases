@@ -1,9 +1,9 @@
 {
   "package": "app.vpnhome.android",
-  "versionCode": 38,
-  "versionName": "0.4.4-alpha.18",
-  "apk": "VPNHome-38.apk",
-  "sha256": "04719ace941de0717c2468f538508b07e14d2f0d68772886145ff005bab39883",
+  "versionCode": 39,
+  "versionName": "0.4.4-alpha.19",
+  "apk": "VPNHome-39.apk",
+  "sha256": "84e7a7273cf98869233247033ff9d5704baa9b99c40031563674fdc0ade09530",
   "signerSha256": "036c6705f0bdc5db98fbfa46205cb89f8f6e71c6f47e2ed6ea4d85d71f19a7ef",
-  "notes": "Remnawave: отдельная диагностика лимита с HWID и без него, приоритет ошибки идентификации, понятные настройки HWID и проверка вложенных параметров подписок."
+  "notes": "Новый бесплатный режим Anti-DPI: локальная TLS-фрагментация без root и VPN-сервера. IP не меняется; обход зависит от сети. Обычный VPN не переключается автоматически."
 }
